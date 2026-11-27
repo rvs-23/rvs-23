@@ -1,77 +1,20 @@
-<div align="center">
-  <a href="https://rvs23.dev" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=rvs-23&label=Profile%20Views&color=00AEFF&style=for-the-badge&logo=matrix" alt="Profile Views"/>
-  </a>
-</div>
+### Hi, I'm Rishav 👋
 
-<div align="center">
-  <h1>
-    <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/terminal.svg" width="30" height="30" alt="Terminal Icon"/> 
-    Hey, I'm Rishav Sharma 
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-  </h1>
-  <h3>&lt; Data Scientist / Developer / Foundry Specialist / Educator &gt;</h3>
-  <p><i>Navigating the digital frontiers and decoding the matrix of data.</i></p>
-</div>
+**I like to teach. I like to build.**
 
-<div align="center">
-  <a href="https://github.com/rvs-23">
-    <img src="https://github-readme-stats.vercel.app/api?username=rvs-23&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&line_height=21" alt="Rishav's GitHub Stats" width="49%"/>
-  </a>
-  <a href="https://github.com/rvs-23">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvs-23&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" width="49%"/>
-  </a>
-</div>
+Teacher, Palantir & AIP engineer, data scientist. I teach people to build on Palantir Foundry, and I like turning intuition into something you can measure.
 
----
+My work, study and projects, year by year: **[rvs23.dev](https://rvs23.dev/)**
 
-### 🚀 **My Interactive Terminal Portfolio**
-<div align="center">
-  <p>Dive into my command-line universe at <strong><a href="https://rvs23.dev" target="_blank" rel="noopener noreferrer">rvs23.dev</a></strong></p>
-  <p>(Type <code>help</code> when you get there!)</p>
-</div>
+#### Walkthroughs
 
----
+- [rv-markdown-paper](https://rvs23.dev/rv-markdown-paper/): a command that turns a Markdown file into a PDF that looks like a page from a well-made book. [Code](https://github.com/rvs-23/rv-markdown-paper)
+- [Nebula](https://rvs23.dev/nebula/): how an assistant answers from a pile of documents instead of from memory.
+- [Loss-ratio hotspots](https://rvs23.dev/loss-ratio-hotspots/): training a model to predict losses, then asking it which factors drove them.
+- [Matrix terminal](https://rvs23.dev/this-site/): a command line over falling-code rain, hidden at `/matrix`, and how the rain actually works.
 
-<details>
-<summary> <strong>About Me</strong></summary>
-<br>
-Professionally a <strong>Data Scientist</strong>, at heart a <strong>Software Enthusiast</strong>, I'm driven by a curiosity for cutting-edge technology and the art of crafting impactful solutions. I believe in continuous learning and applying elegant approaches to complex challenges.
-<br><br>
-📝 I regularly decrypt my thoughts, projects, and detailed write-ups into articles on <a href="https://rvs.medium.com/"><strong>Medium</strong></a>.
-</details>
+#### Elsewhere
 
-<details>
-<summary> <strong>Languages & Tools Matrix</strong></summary>
-<br>
-<p align="center">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="Python" width="50" height="50"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="50" height="50"/></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="45" height="45"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg" alt="Pandas" width="50" height="50"/></a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original-wordmark.svg" alt="NumPy" width="50" height="50"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="50" height="50"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="50" height="50"/></a>
-  <a href="https://www.palantir.com/platforms/foundry/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/25181517/192158953-60563242-3d77-4be2-a33d-be22c6292dcf.png" alt="Palantir Foundry" width="45" height="45"/></a> 
-</p>
-</details>
+[rvs23.dev](https://rvs23.dev/) · [LinkedIn](https://www.linkedin.com/in/rishav-sharma-23rvs) · [Medium](https://medium.com/@rvs)
 
-<details>
-<summary> <strong>Connect</strong></summary>
-<br>
-<p align="center">
-  <a href="https://www.linkedin.com/in/rishav-sharma-23rvs/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://rvs.medium.com/" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="mailto:rishavsharma.du.or.22@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-</p>
-</details>
-
----
-
-<div align="center">
-  <blockquote>
-    <p><i>"You have already made the choice. Now, you just have to understand it."</i></p>
-  </blockquote>
-</div>
+<sub>[*"You have already made the choice. Now, you just have to understand it."*](https://rvs23.dev/matrix/)</sub>
