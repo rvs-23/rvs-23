@@ -19,6 +19,7 @@ A command that turns a Markdown note into a PDF in my own design.
 How an assistant answers from a pile of documents instead of from memory.
 </td>
 </tr>
+<tr></tr><!-- GitHub tints every second row; this empty one takes the tint -->
 <tr>
 <td width="50%" valign="top">
 <a href="https://rvs23.dev/loss-ratio-hotspots/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/loss-ratio-dark.png"><img src="images/loss-ratio.png" width="100%" alt="Dots show which factors lower or raise a predicted loss"></picture></a><br>
